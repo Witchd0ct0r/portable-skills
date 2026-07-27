@@ -28,7 +28,8 @@ SILENT = re.compile(r"no visible output", re.I)
 SYNTH_MARKERS = ("<command-name>", "<local-command", "<system-reminder", "Caveat:",
                  "<command-message", "[Request interrupted", "<bash-",
                  "This session is being continued", "hookSpecificOutput",
-                 "<user-memory", "<EXTREMELY_IMPORTANT", "<SUBAGENT")
+                 "<user-memory", "<EXTREMELY_IMPORTANT", "<SUBAGENT",
+                 "<task-notification>")
 
 def texts_from(content):
     if isinstance(content, str):
