@@ -14,6 +14,10 @@ without the user re-deriving deploy topology, decisions, or where work stopped.
 
 ## Workflow
 
+0. **Stop what you started.** Review this session's own actions for any dev/local server,
+   watcher, or background process you started and haven't already stopped. Stop it now.
+   Note in the handoff's "State" section either that it was stopped, or that none was
+   running — don't leave this unstated.
 1. **Locate the handoff dir.** Use the project's existing convention if present
    (`docs/handoffs/`, else `docs/superpowers/handoffs/`). Create `docs/handoffs/` if none.
 2. **Name it** `YYYY-MM-DD-HHMM-<short-topic>.md` (matches the newest-file sort `/boot` uses).
@@ -48,7 +52,9 @@ One paragraph: what phase we're in, what just got done, what's verified vs unver
 
 ## Quality checks
 
-- **Next-step is startable cold** — a fresh session could act on step 1 without asking.
+- **No server left running** — if this session started a dev/local process, it's stopped
+  before the handoff is written, and the handoff says so either way.
+- **Next-step is startable cold** — a fresh session could act on step 2 without asking.
 - **Unverified work is labeled** — never write "done" for something not verified (evidence
   before assertions).
 - **Env/deploy facts captured in `docs/runbooks/`** — recurring re-derivation (SSH users,
